@@ -73,3 +73,24 @@ answer: claude URL pattern and backend developer
 # params.append() vs params.set()
 * - .set() : sets totally new in URL
 * - .append() : adds with existing ones in URL
+
+
+## Search -------- Class record: tanstack4, tanstack 5 video -----------------------------------------------
+* - after __searching__ has to to directed to __product page__ to **match with search** to different route
+(ss: SEARCH ecommerce-3-REDIRECT URL to match Search- example Startech)
+
+* - __Enter key__ : onKeyUp, e.key === "Enter"
+* - to __redirect__ to serach route : **useNavigate** hook, 
+                                     **navigate("url path/param")**
+
+# Debounce React vs Debounce JS: Labib Example
+# Debounce in Search : React Debounce : React Debounce Search input
+* - folder preferable : **utils**
+* - **useDebounce** hook
+
+  # **placeHolderData** for holding previous data before fully loading new data
+  `placeHolderData : (prev) => prev,` while fetching api 
+
+   # multiple event can be used in **input**
+
+   # encodedURIComponent(query) : removes any other script, symbols, functions other than a read only text" so that user cannot add any script via **search** input
