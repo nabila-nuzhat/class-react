@@ -647,7 +647,7 @@ React Hooks
 
 - useState()
     - Basic Syntax
-    javascriptconst [state, setState] = useState(initialValue);
+    const [state, setState] = useState(initialValue);
     - setState namimg convention
     state — the current value
     setState — function to update it
